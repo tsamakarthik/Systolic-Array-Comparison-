@@ -249,6 +249,12 @@ The systolic array design was also synthesised and implemented using Xilinx Viva
 
 The FPGA implementation uses LUTs and carry-chain resources for the arithmetic operations without using dedicated DSP or block RAM resources.
 
+## FPGA RTL Schematic
+
+![FPGA RTL Schematic](FPGA.jpeg)
+
+
+
 ## 10. Conclusion
 
 This project demonstrates the design and implementation of a 3×3 Systolic Array Matrix Multiplier using structural Verilog HDL.
@@ -267,7 +273,7 @@ The complete project report contains detailed information about the project intr
 
 ### Complete Project Documentation
 
-[View 3×3 Systolic Array Project Report](Systolic_Array_Comparison_Report_Final.docx)
+[View 3×3 Systolic Array Project Report](Systolic_Array_Comparison_Report_Final.pdf)
 
 ---
 
