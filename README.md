@@ -54,7 +54,7 @@ These blocks work together to perform parallel matrix multiplication using the s
 
 ### Systolic Array Architecture Diagram
 
-![Systolic Array Architecture](images/systolic_array_architecture.png)
+![Systolic Array Architecture](https://github.com/tsamakarthik/Systolic-Array-Comparison-/blob/main/%20systolic_array_architecture.png)
 
 ### Matrix Multiplication
 
