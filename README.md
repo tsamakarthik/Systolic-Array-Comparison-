@@ -216,7 +216,7 @@ The post-route implementation has no DRC violations or connectivity problems. Ho
 
 ### Innovus Floorplan
 
-![Innovus Floorplan](images/innovus_floorplan.png)
+![Innovus Floorplan](https://github.com/tsamakarthik/Systolic-Array-Comparison-/blob/main/innovus_floorplan.png)
 
 
 ### Innovus Routed Layout
