@@ -108,13 +108,6 @@ The RTL simulation results match the expected output values for all test cases.
 
 ![RTL Simulation Waveform](https://github.com/tsamakarthik/Systolic-Array-Comparison-/blob/main/waveform_rtl_simvision.png)
 
-### Post-Layout Simulation
-
-Post-layout simulation was performed using the Innovus-generated gate-level netlist and SDF back-annotated timing information.
-
-The simulation produces the same matrix multiplication results as the RTL simulation.
-
-![Post Layout Simulation](images/timing_post_layout_simvision.png)
 
 ## 5. Technologies Used
 
