@@ -221,7 +221,7 @@ The post-route implementation has no DRC violations or connectivity problems. Ho
 
 ### Innovus Routed Layout
 
-![Innovus Routed Layout](images/innovus_routed_layout.png)
+![Innovus Routed Layout](innovus_routed_layout.png)
 
 ## 9. FPGA Implementation
 
