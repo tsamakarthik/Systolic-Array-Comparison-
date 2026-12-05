@@ -184,7 +184,7 @@ The RTL design was synthesised using Cadence Genus 21.14 with the GSCLib045 stan
 
 ### Genus Synthesis Screenshot
 
-![Genus Synthesis](images/genus_synthesis.png)
+![Genus Synthesis](https://github.com/tsamakarthik/Systolic-Array-Comparison-/blob/main/genus_schematic_zoom_paper_design.png)
 
 ### Innovus Physical Design
 
@@ -218,13 +218,6 @@ The post-route implementation has no DRC violations or connectivity problems. Ho
 
 ![Innovus Floorplan](images/innovus_floorplan.png)
 
-### Innovus Placement
-
-![Innovus Placement](images/innovus_placement.png)
-
-### Innovus Clock Tree Synthesis
-
-![Innovus CTS](images/innovus_cts.png)
 
 ### Innovus Routed Layout
 
