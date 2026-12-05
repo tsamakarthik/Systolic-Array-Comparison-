@@ -106,7 +106,7 @@ The RTL simulation results match the expected output values for all test cases.
 
 ### RTL Simulation Waveform
 
-![RTL Simulation Waveform](images/timing_simvision.png)
+![RTL Simulation Waveform](https://github.com/tsamakarthik/Systolic-Array-Comparison-/blob/main/waveform_rtl_simvision.png)
 
 ### Post-Layout Simulation
 
